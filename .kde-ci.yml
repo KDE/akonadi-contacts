@@ -9,11 +9,11 @@ Dependencies:
     'frameworks/prison': '@latest-kf6'
     'frameworks/kcodecs': '@latest-kf6'
     'frameworks/kcolorscheme': '@latest-kf6'
+    'frameworks/kio': '@latest-kf6'
     'pim/akonadi': '@same'
     'frameworks/kmime': '@latest-kf6'
     'pim/grantleetheme': '@same'
     'frameworks/ktexttemplate': '@stable'
-    'libraries/ktextaddons': '@latest-kf6'
 
 Options:
  require-passing-tests-on: ['@all']
