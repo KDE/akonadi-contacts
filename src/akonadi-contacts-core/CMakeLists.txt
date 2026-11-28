@@ -126,7 +126,6 @@ target_link_libraries(
         KF6::GuiAddons
         KF6::I18n
         KF6::Mime
-        KF6::TextUtils
 )
 set_target_properties(
     KPim6AkonadiContactCore

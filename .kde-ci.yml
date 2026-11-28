@@ -13,7 +13,6 @@ Dependencies:
     'frameworks/kmime': '@latest-kf6'
     'pim/grantleetheme': '@same'
     'frameworks/ktexttemplate': '@stable'
-    'libraries/ktextaddons': '@latest-kf6'
 
 Options:
  require-passing-tests-on: ['@all']
