@@ -235,4 +235,8 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/AkonadiContactCore
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6AkonadiContactCore akonadicontactcore.qdocconf)
+ecm_generate_qdoc(KPim6AkonadiContactCore akonadicontactcore.qdocconf
+    HEADERS
+        ${AKONADICONTACTCORE_FILES}
+        akonadicontactcore_qdocmoduleheader.h
+)

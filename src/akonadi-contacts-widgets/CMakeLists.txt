@@ -366,4 +366,8 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/AkonadiContactWidgets
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6AkonadiContactWidgets akonadicontactwidgets.qdocconf)
+ecm_generate_qdoc(KPim6AkonadiContactWidgets akonadicontactwidgets.qdocconf
+    HEADERS
+        ${AKONADICONTACTWIDGETS_FILES}
+        akonadicontactwidgets_qdocmoduleheader.h
+)
