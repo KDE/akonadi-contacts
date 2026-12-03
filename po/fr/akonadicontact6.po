@@ -1204,8 +1204,8 @@ msgid ""
 "A contact with the email address <email>%1</email> is already in your "
 "address book."
 msgstr ""
-"Un contact avec l'adresse de courrier électronique <b>%1</b> existe déjà "
-"dans votre carnet d'adresses."
+"Un contact avec l'adresse de courrier électronique <email>%1</email> existe "
+"déjà dans votre carnet d'adresses."
 
 #: akonadi-contacts-widgets/job/addemailaddressjob.cpp:124
 #: akonadi-contacts-widgets/job/addemaildisplayjob.cpp:163
