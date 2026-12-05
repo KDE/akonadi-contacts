@@ -12,6 +12,7 @@
 #include <Akonadi/CollectionComboBox>
 
 #include <KContacts/Addressee>
+#include <kconfig_version.h>
 
 #include <KConfig>
 #include <KLocalizedString>
@@ -121,7 +122,11 @@ public:
         KConfig config(QStringLiteral("akonadi_contactrc"));
         KConfigGroup group(&config, QLatin1StringView(myContactEditorDialogDialogGroupName));
         group.writeEntry("Size", q->size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 
     ContactEditorDialog *const q;

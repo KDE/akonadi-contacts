@@ -14,6 +14,7 @@ using namespace Akonadi;
 
 #include <KConfig>
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QDesktopServices>
@@ -48,7 +49,11 @@ public:
         KConfig config(QStringLiteral("akonadi_contactrc"));
         KConfigGroup group(&config, QLatin1StringView(myContactViewerDialogGroupName));
         group.writeEntry("Size", q->size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 
     ContactViewerDialog *const q;

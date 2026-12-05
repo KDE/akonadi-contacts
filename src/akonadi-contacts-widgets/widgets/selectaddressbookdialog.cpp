@@ -7,6 +7,7 @@
 
 #include <KConfigGroup>
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KContacts/Addressee>
 #include <KSharedConfig>
@@ -54,7 +55,11 @@ void SelectAddressBookDialogPrivate::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySelectAddressBookDialogGroupName));
     group.writeEntry("Size", q->size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 SelectAddressBookDialog::SelectAddressBookDialog(QWidget *parent)
