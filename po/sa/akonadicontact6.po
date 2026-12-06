@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-contacts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-12-20 21:51+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -239,7 +239,7 @@ msgstr "परिवर्तनं Ignore and Overwrite कुर्वन्�
 
 #: akonadi-contacts-widgets/contacteditor.cpp:281
 #: akonadi-contacts-widgets/contactgroupeditor.cpp:293
-#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:28
+#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
@@ -251,67 +251,67 @@ msgid "Select the address book the new contact shall be saved in:"
 msgstr ""
 "नूतनः सम्पर्कः यस्मिन् पतापुस्तिकायां रक्षितः भविष्यति तस्मिन् पतापुस्तिकायां चयनं कुर्वन्तु:"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:43
+#: akonadi-contacts-widgets/contacteditordialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "New Contact"
 msgstr "नया सम्पर्क"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:43
+#: akonadi-contacts-widgets/contacteditordialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Contact"
 msgstr "सम्पादन सम्पर्क"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:70
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:100
+#: akonadi-contacts-widgets/contacteditordialog.cpp:71
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:105
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Add to:"
 msgstr "योजयतु :"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:179
+#: akonadi-contacts-widgets/contacteditordialog.cpp:184
 #, kde-format
 msgctxt "@info"
 msgid "Location was not saved. Do you want to close editor?"
 msgstr "स्थानं न रक्षितम्। सम्पादकं बन्दं कर्तुम् इच्छति वा ?"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:180
-#: akonadi-contacts-widgets/contacteditordialog.cpp:198
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:163
+#: akonadi-contacts-widgets/contacteditordialog.cpp:185
+#: akonadi-contacts-widgets/contacteditordialog.cpp:203
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:168
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirmation"
 msgstr "पुष्टिः"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:181
+#: akonadi-contacts-widgets/contacteditordialog.cpp:186
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Editor"
 msgstr "सम्पादकं बन्दं कुर्वन्तु"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:182
+#: akonadi-contacts-widgets/contacteditordialog.cpp:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Close"
 msgstr "मा पिधातु"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:197
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:162
+#: akonadi-contacts-widgets/contacteditordialog.cpp:202
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:167
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to cancel?"
 msgstr "किं भवन्तः वास्तवमेव रद्दं कर्तुम् इच्छन्ति ?"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:199
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:164
+#: akonadi-contacts-widgets/contacteditordialog.cpp:204
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:169
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel Editing"
 msgstr "सम्पादनं रद्दं कुर्वन्तु"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:200
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:165
+#: akonadi-contacts-widgets/contacteditordialog.cpp:205
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:170
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Cancel"
@@ -357,13 +357,13 @@ msgstr "समूहस्य सदस्यैः सह सम्पर्क
 msgid "Search..."
 msgstr "अन्वेषण..."
 
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:77
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:82
 #, kde-format
 msgctxt "@title:window"
 msgid "New Contact Group"
 msgstr "नया सम्पर्क समूह"
 
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:77
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:82
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Contact Group"
@@ -381,7 +381,7 @@ msgctxt "@title:window"
 msgid "Contact %1"
 msgstr "%1 सम्पर्क करें"
 
-#: akonadi-contacts-widgets/contactviewerdialog.cpp:64
+#: akonadi-contacts-widgets/contactviewerdialog.cpp:69
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Contact"
@@ -1666,7 +1666,7 @@ msgstr "संहिता प्रतिलिपि कुर्वन्त�
 msgid "<p style=\"color: white;\"><b>Waiting for operation</b><br/></p>"
 msgstr "<p style=\"color: white;\"><b>संचालनस्य प्रतीक्षां कुर्वन्</b><br/></p>"
 
-#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:29
+#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:30
 #, kde-format
 msgctxt "@info"
 msgid "Select the address book where the contact will be saved:"

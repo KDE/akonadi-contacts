@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadicontact\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2012-07-11 10:24+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -242,7 +242,7 @@ msgstr "មិន​អើ​ពើ​ និង​សរសេរ​ជាន�
 
 #: akonadi-contacts-widgets/contacteditor.cpp:281
 #: akonadi-contacts-widgets/contactgroupeditor.cpp:293
-#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:28
+#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Select Address Book"
 msgctxt "@title:window"
@@ -254,65 +254,65 @@ msgstr "ជ្រើស​សៀវភៅ​​អាសយដ្ឋាន​"
 msgid "Select the address book the new contact shall be saved in:"
 msgstr "ជ្រើស​សៀវភៅ​អាសយដ្ឋាន​ទំនាក់ទំនង​​​ថ្មី​នឹង​ត្រូវ​បាន​រក្សាទុក​នៅ​ក្នុង​ ៖"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:43
+#: akonadi-contacts-widgets/contacteditordialog.cpp:44
 #, fuzzy, kde-format
 #| msgid "New Contact"
 msgctxt "@title:window"
 msgid "New Contact"
 msgstr "ទំនាក់ទំនង​ថ្មី​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:43
+#: akonadi-contacts-widgets/contacteditordialog.cpp:44
 #, fuzzy, kde-format
 #| msgid "Edit Contact"
 msgctxt "@title:window"
 msgid "Edit Contact"
 msgstr "កែសម្រួល​ទំនាក់ទំនង​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:70
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:100
+#: akonadi-contacts-widgets/contacteditordialog.cpp:71
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:105
 #, fuzzy, kde-format
 #| msgid "Add to:"
 msgctxt "@label:textbox"
 msgid "Add to:"
 msgstr "បន្ថែម​ទៅ​ ៖​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:179
+#: akonadi-contacts-widgets/contacteditordialog.cpp:184
 #, kde-format
 msgctxt "@info"
 msgid "Location was not saved. Do you want to close editor?"
 msgstr ""
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:180
-#: akonadi-contacts-widgets/contacteditordialog.cpp:198
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:163
+#: akonadi-contacts-widgets/contacteditordialog.cpp:185
+#: akonadi-contacts-widgets/contacteditordialog.cpp:203
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:168
 #, fuzzy, kde-format
 #| msgid "Confirm Delete"
 msgctxt "@title:window"
 msgid "Confirmation"
 msgstr "អះអាង​ការ​​លុប​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:181
+#: akonadi-contacts-widgets/contacteditordialog.cpp:186
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Editor"
 msgstr ""
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:182
+#: akonadi-contacts-widgets/contacteditordialog.cpp:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Close"
 msgstr ""
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:197
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:162
+#: akonadi-contacts-widgets/contacteditordialog.cpp:202
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:167
 #, fuzzy, kde-format
 #| msgid "Do you really want to delete this address?"
 msgctxt "@info"
 msgid "Do you really want to cancel?"
 msgstr "តើ​អ្នក​ពិត​ជា​ចង់​លុប​អាសយដ្ឋាន​នេះ​ឬ​ ?​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:199
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:164
+#: akonadi-contacts-widgets/contacteditordialog.cpp:204
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:169
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Cancel"
@@ -320,8 +320,8 @@ msgctxt "@action:button"
 msgid "Cancel Editing"
 msgstr "បោះ​បង់​"
 
-#: akonadi-contacts-widgets/contacteditordialog.cpp:200
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:165
+#: akonadi-contacts-widgets/contacteditordialog.cpp:205
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:170
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Cancel"
@@ -370,14 +370,14 @@ msgstr "សមាជិក​ក្រុម​ទំនាក់ទំនង​
 msgid "Search..."
 msgstr "ស្វែង​រក​ ៖"
 
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:77
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:82
 #, fuzzy, kde-format
 #| msgid "New Contact Group"
 msgctxt "@title:window"
 msgid "New Contact Group"
 msgstr "ក្រុម​ទំនាក់ទំនង​ថ្មី​"
 
-#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:77
+#: akonadi-contacts-widgets/contactgroupeditordialog.cpp:82
 #, fuzzy, kde-format
 #| msgid "Edit Contact Group"
 msgctxt "@title:window"
@@ -398,7 +398,7 @@ msgctxt "@title:window"
 msgid "Contact %1"
 msgstr "​ទំនាក់ទំនង​​ %1"
 
-#: akonadi-contacts-widgets/contactviewerdialog.cpp:64
+#: akonadi-contacts-widgets/contactviewerdialog.cpp:69
 #, fuzzy, kde-format
 #| msgid "Show Contact"
 msgctxt "@title:window"
@@ -1750,7 +1750,7 @@ msgstr "ចម្លង​ទំនាក់ទំនង​​ %1​​"
 msgid "<p style=\"color: white;\"><b>Waiting for operation</b><br/></p>"
 msgstr "<p style=\"color: white;\"><b>កំពុង​រង់ចាំ​ប្រតិបត្តិ​ការ​​</b><br/></p>"
 
-#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:29
+#: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:30
 #, fuzzy, kde-format
 #| msgid "Select the address book the new contact shall be saved in:"
 msgctxt "@info"
