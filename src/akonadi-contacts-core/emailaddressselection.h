@@ -40,6 +40,8 @@ class AKONADI_CONTACT_CORE_EXPORT EmailAddressSelection
 {
 public:
     /*!
+     * \typealias Akonadi::EmailAddressSelection::List
+     *
      * A list of email address selection objects.
      */
     using List = QList<EmailAddressSelection>;

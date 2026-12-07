@@ -75,75 +75,40 @@ class AKONADI_CONTACT_CORE_EXPORT ContactsTreeModel : public EntityTreeModel
 public:
     /*!
      * Describes the columns that can be shown by the model.
+     *
+     * \value FullName Shows the formatted name or, if empty, the assembled name.
+     * \value FamilyName Shows the family name.
+     * \value GivenName Shows the given name.
+     * \value Birthday Shows the birthday.
+     * \value HomeAddress Shows the formatted home address.
+     * \value BusinessAddress Shows the formatted business address.
+     * \value PhoneNumbers Shows the phone numbers.
+     * \value PreferredEmail Shows the preferred email address.
+     * \value AllEmails Shows all email address.
+     * \value Organization Shows organization name.
+     * \value Role Shows the role of a contact.
+     * \value Homepage Shows homepage url.
+     * \value Note Shows the note.
      */
     enum Column {
-        /*!
-         * Shows the formatted name or, if empty, the assembled name.
-         */
         FullName,
-
-        /*!
-         * Shows the family name.
-         */
         FamilyName,
-
-        /*!
-         * Shows the given name.
-         */
         GivenName,
-
-        /*!
-         * Shows the birthday.
-         */
         Birthday,
-
-        /*!
-         * Shows the formatted home address.
-         */
         HomeAddress,
-
-        /*!
-         * Shows the formatted business address.
-         */
         BusinessAddress,
-
-        /*!
-         * Shows the phone numbers.
-         */
         PhoneNumbers,
-
-        /*!
-         * Shows the preferred email address.
-         */
         PreferredEmail,
-
-        /*!
-         * Shows all email address.
-         */
         AllEmails,
-
-        /*!
-         * Shows organization name.
-         */
         Organization,
-
-        /*!
-         * Shows the role of a contact.
-         */
         Role,
-
-        /*!
-         * Shows homepage url.
-         */
         Homepage,
-
-        /*!
-         * Shows the note.
-         */
         Note
     };
 
     /*!
+     * \typealias Akonadi::ContactsTreeModel::Columns
+     *
      * Describes a list of columns of the contacts tree model.
      */
     using Columns = QList<Column>;
