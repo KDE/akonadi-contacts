@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-10-28 23:01+0100\n"
+"PO-Revision-Date: 2026-12-08 23:38+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: akonadi-contacts-core/contactgroupmodel.cpp:194
 #, kde-format
@@ -1042,7 +1042,7 @@ msgstr "Odstranit"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: akonadi-contacts-widgets/editor/personaleditor/personaleditorwidget.cpp:33
 #, kde-format
@@ -1639,7 +1639,9 @@ msgstr "Nová sk&upina..."
 msgid ""
 "Create a new group<p>You will be presented with a dialog where you can add a "
 "new group of contacts.</p>"
-msgstr "Vytvořit novou skupinu"
+msgstr ""
+"Vytvořit novou skupinu<p>Zobrazí se dialogové okno, ve kterém můžete přidat "
+"novou skupinu kontaktů.</p>"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:558
 #, kde-format
