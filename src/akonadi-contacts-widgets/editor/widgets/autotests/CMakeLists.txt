@@ -12,6 +12,5 @@ target_link_libraries(
     preferredlineeditwidgettest
     Qt::Test
     Qt::Widgets
-    KF6::Completion
     KF6::I18n
 )

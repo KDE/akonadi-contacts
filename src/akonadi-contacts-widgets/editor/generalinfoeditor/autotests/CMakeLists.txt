@@ -15,7 +15,6 @@ target_link_libraries(
     KPim6::AkonadiContactWidgets
     KF6::Contacts
     KF6::I18n
-    KF6::Completion
 )
 
 set(mailwidgettest_SRCS
@@ -31,7 +30,6 @@ target_link_libraries(
     KPim6::AkonadiContactWidgets
     KF6::Contacts
     KF6::I18n
-    KF6::Completion
 )
 
 set(messagingwidgettest_SRCS
@@ -48,8 +46,6 @@ target_link_libraries(
     KPim6::AkonadiContactWidgets
     KF6::Contacts
     KF6::I18n
-    KF6::Completion
-    KF6::Service
 )
 
 set(contactselecttypecomboboxtest_SRCS
@@ -80,7 +76,6 @@ target_link_libraries(
     Qt::Widgets
     KPim6::AkonadiContactWidgets
     KF6::I18n
-    KF6::Completion
 )
 
 set(blogfeedwidgettest_SRCS
@@ -96,7 +91,6 @@ target_link_libraries(
     Qt::Widgets
     KPim6::AkonadiContactWidgets
     KF6::I18n
-    KF6::Completion
 )
 
 set(messageformattingwidgettest_SRCS

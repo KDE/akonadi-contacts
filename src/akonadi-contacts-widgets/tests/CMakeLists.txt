@@ -12,7 +12,6 @@ macro(add_akonadi_contact_demo _source)
         KPim6::AkonadiContactCore
         KF6::Completion
         KF6::I18n
-        KF6::WidgetsAddons
         KPim6::AkonadiContactWidgets
         Qt::Test
     )

@@ -27,7 +27,6 @@ target_link_libraries(
     KF6::Contacts
     KF6::I18n
     KF6::Completion
-    KF6::IconThemes
     KF6::WidgetsAddons
     KF6::KIOCore
     KPim6::AkonadiWidgets
