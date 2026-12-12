@@ -21,10 +21,11 @@ using namespace Akonadi;
 #include <QDialogButtonBox>
 #include <QPushButton>
 #include <QVBoxLayout>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myContactViewerDialogGroupName[] = "ContactViewer";
+constexpr auto myContactViewerDialogGroupName = "ContactViewer"_L1;
 }
 class Akonadi::ContactViewerDialogPrivate
 {
@@ -37,7 +38,7 @@ public:
     void readConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactViewerDialogGroupName));
+        KConfigGroup group(&config, myContactViewerDialogGroupName);
         const QSize size = group.readEntry("Size", QSize(500, 600));
         if (size.isValid()) {
             q->resize(size);
@@ -47,7 +48,7 @@ public:
     void writeConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactViewerDialogGroupName));
+        KConfigGroup group(&config, myContactViewerDialogGroupName);
         group.writeEntry("Size", q->size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
         group.syncNow();

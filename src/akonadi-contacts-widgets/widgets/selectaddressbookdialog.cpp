@@ -11,11 +11,12 @@
 
 #include <KContacts/Addressee>
 #include <KSharedConfig>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace Akonadi;
 namespace
 {
-const char mySelectAddressBookDialogGroupName[] = "SelectAddressBookDialog";
+constexpr auto mySelectAddressBookDialogGroupName = "SelectAddressBookDialog"_L1;
 }
 class Akonadi::SelectAddressBookDialogPrivate
 {
@@ -44,7 +45,7 @@ public:
 
 void SelectAddressBookDialogPrivate::readConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySelectAddressBookDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), mySelectAddressBookDialogGroupName);
     const QSize size = group.readEntry("Size", QSize(600, 400));
     if (size.isValid()) {
         q->resize(size);
@@ -53,7 +54,7 @@ void SelectAddressBookDialogPrivate::readConfig()
 
 void SelectAddressBookDialogPrivate::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySelectAddressBookDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), mySelectAddressBookDialogGroupName);
     group.writeEntry("Size", q->size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

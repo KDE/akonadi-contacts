@@ -23,12 +23,13 @@
 #include <QLabel>
 #include <QPushButton>
 #include <QVBoxLayout>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace Akonadi;
 
 namespace
 {
-const char myContactGroupEditorDialogGroupName[] = "ContactGroupEditorDialog";
+constexpr auto myContactGroupEditorDialogGroupName = "ContactGroupEditorDialog"_L1;
 }
 class Akonadi::ContactGroupEditorDialogPrivate
 {
@@ -49,7 +50,7 @@ public:
     void readConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactGroupEditorDialogGroupName));
+        KConfigGroup group(&config, myContactGroupEditorDialogGroupName);
         const QSize size = group.readEntry("Size", QSize(470, 400));
         if (size.isValid()) {
             q->resize(size);
@@ -59,7 +60,7 @@ public:
     void writeConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactGroupEditorDialogGroupName));
+        KConfigGroup group(&config, myContactGroupEditorDialogGroupName);
         group.writeEntry("Size", q->size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
         group.syncNow();

@@ -23,11 +23,12 @@
 #include <QGridLayout>
 #include <QLabel>
 #include <QVBoxLayout>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace Akonadi;
 namespace
 {
-const char myContactEditorDialogDialogGroupName[] = "ContactEditor";
+constexpr auto myContactEditorDialogDialogGroupName = "ContactEditor"_L1;
 }
 class Akonadi::ContactEditorDialogPrivate
 {
@@ -110,7 +111,7 @@ public:
     void readConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactEditorDialogDialogGroupName));
+        KConfigGroup group(&config, myContactEditorDialogDialogGroupName);
         const QSize size = group.readEntry("Size", QSize(800, 500));
         if (size.isValid()) {
             q->resize(size);
@@ -120,7 +121,7 @@ public:
     void writeConfig()
     {
         KConfig config(QStringLiteral("akonadi_contactrc"));
-        KConfigGroup group(&config, QLatin1StringView(myContactEditorDialogDialogGroupName));
+        KConfigGroup group(&config, myContactEditorDialogDialogGroupName);
         group.writeEntry("Size", q->size());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
         group.syncNow();
