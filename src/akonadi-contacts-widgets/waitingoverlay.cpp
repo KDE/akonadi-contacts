@@ -32,6 +32,7 @@ WaitingOverlay::WaitingOverlay(KJob *job, QWidget *baseWidget, QWidget *parent)
     QBoxLayout *topLayout = new QVBoxLayout(this);
     topLayout->addStretch();
     auto description = new QLabel(this);
+    description->setTextFormat(Qt::RichText);
     description->setText(i18n("<p style=\"color: white;\"><b>Waiting for operation</b><br/></p>"));
     description->setAlignment(Qt::AlignHCenter | Qt::AlignVCenter);
     topLayout->addWidget(description);
