@@ -3,13 +3,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2009, 2010.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-11-22 12:45+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -123,13 +124,13 @@ msgstr "Gadadiena"
 #: akonadi-contacts-core/standardcontactformatter.cpp:201
 #, kde-format
 msgid "Assistant's Name"
-msgstr "Palīga vārds"
+msgstr "Asistenta vārds"
 
 #: akonadi-contacts-core/grantlee/contactgrantleewrapper.cpp:43
 #: akonadi-contacts-core/standardcontactformatter.cpp:202
 #, kde-format
 msgid "Manager's Name"
-msgstr "Menedžera vārds"
+msgstr "Vadītāja vārds"
 
 #: akonadi-contacts-core/grantlee/contactgrantleewrapper.cpp:48
 #: akonadi-contacts-core/standardcontactformatter.cpp:204
@@ -213,7 +214,7 @@ msgstr "Nodaļa"
 #: akonadi-contacts-core/standardcontactformatter.cpp:205
 #, kde-format
 msgid "IM Address"
-msgstr "Ziņapm. adrese"
+msgstr "Tūlītējās ziņojumapmaiņas adrese"
 
 #: akonadi-contacts-widgets/contacteditor.cpp:165
 #, kde-format
@@ -334,14 +335,14 @@ msgstr "Kontaktu grupas nosaukums nedrīkst būt tukšs."
 #: akonadi-contacts-widgets/contactgroupeditor.cpp:294
 #, kde-format
 msgid "Select the address book the new contact group shall be saved in:"
-msgstr "Izvēlieties adrešu grāmatu, kurā saglabāt jauno kontaktu:"
+msgstr "Izvēlieties adrešu grāmatu, kurā saglabāt jauno kontaktu grupu:"
 
 #. i18n: ectx: property (text), widget (QLabel, groupNameLabel)
 #: akonadi-contacts-widgets/contactgroupeditor.ui:29
 #, kde-format
 msgctxt "@label The name of a contact group"
 msgid "Name:"
-msgstr "Vārds:"
+msgstr "Nosaukums:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: akonadi-contacts-widgets/contactgroupeditor.ui:59
@@ -419,7 +420,7 @@ msgstr "Pievienot pasta indeksu"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add Locality"
-msgstr "Pievienot apvidu (pagastu)"
+msgstr "Pievienot apdzīvoto vietu"
 
 #: akonadi-contacts-widgets/editor/addresseditor/addresslocationwidget.cpp:89
 #, kde-format
@@ -630,14 +631,14 @@ msgstr "Izmantot šo lauciņu visiem kontaktiem"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Custom Field Title"
-msgstr "Pielāgots lauka nosaukums"
+msgstr "Pielāgotā lauka nosaukums"
 
 #: akonadi-contacts-widgets/editor/customfieldeditor/customfieldeditorwidget.cpp:38
 #: akonadi-contacts-widgets/editor/personaleditor/personaleditorwidget.cpp:72
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add name"
-msgstr "Pievienot vārdu"
+msgstr "Pievienot nosaukumu"
 
 #: akonadi-contacts-widgets/editor/customfieldeditor/customfieldeditorwidget.cpp:61
 #, kde-format
@@ -667,7 +668,7 @@ msgstr "Laiks"
 #: akonadi-contacts-widgets/editor/customfieldeditor/customfieldeditorwidget.cpp:66
 #, kde-format
 msgid "DateTime"
-msgstr "Datums, laiks"
+msgstr "Datums un laiks"
 
 #: akonadi-contacts-widgets/editor/customfieldeditor/customfieldeditorwidget.cpp:67
 #, kde-format
@@ -799,7 +800,7 @@ msgstr "Atļaut attālināto saturu saņemtajos HTML ziņojumos"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Show messages received from this contact as:"
-msgstr "Ziņojumus, kas ir saņemti no šī kontakta parādīt kā:"
+msgstr "Ziņojumus, kas ir saņemti no šī kontakta, parādīt kā:"
 
 #: akonadi-contacts-widgets/editor/generalinfoeditor/messageformattingwidget.cpp:34
 #, kde-format
@@ -855,7 +856,7 @@ msgstr "Rediģēt kontakta vārdu"
 #: akonadi-contacts-widgets/editor/generalinfoeditor/nameeditdialog.cpp:50
 #, kde-format
 msgid "Honorific prefixes:"
-msgstr "Uzruna ar priedēkli:"
+msgstr "Goda prefiksi:"
 
 #: akonadi-contacts-widgets/editor/generalinfoeditor/nameeditdialog.cpp:51
 #, kde-format
@@ -875,7 +876,7 @@ msgstr "Uzvārdi:"
 #: akonadi-contacts-widgets/editor/generalinfoeditor/nameeditdialog.cpp:54
 #, kde-format
 msgid "Honorific suffixes:"
-msgstr "Uzruna ar piedēkli:"
+msgstr "Goda sufiksi:"
 
 #: akonadi-contacts-widgets/editor/generalinfoeditor/nameeditdialog.cpp:55
 #, kde-format
@@ -1328,10 +1329,10 @@ msgid_plural ""
 msgstr[0] ""
 "Vai tiešām vēlaties dzēst šo %1 adrešu grāmatas mapi un visas tās apakšmapes?"
 msgstr[1] ""
-"Vai tiešām vēlaties dzēst šīs %1 adrešu grāmatas mapes un visas tās "
+"Vai tiešām vēlaties dzēst šīs %1 adrešu grāmatas mapes un visas to "
 "apakšmapes?"
 msgstr[2] ""
-"Vai tiešām vēlaties dzēst šīs %1 adrešu grāmatas mapes un visas tās "
+"Vai tiešām vēlaties dzēst šīs %1 adrešu grāmatas mapes un visas to "
 "apakšmapes?"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:133
@@ -1339,9 +1340,9 @@ msgstr[2] ""
 msgctxt "@title:window"
 msgid "Delete address book folder?"
 msgid_plural "Delete address book folders?"
-msgstr[0] "Dzēst adrešu grāmatas mapi?"
-msgstr[1] "Dzēst adrešu grāmatas mapes?"
-msgstr[2] "Dzēst adrešu grāmatas mapes?"
+msgstr[0] "Vai dzēst adrešu grāmatas mapi?"
+msgstr[1] "Vai dzēst adrešu grāmatas mapes?"
+msgstr[2] "Vai dzēst adrešu grāmatas mapes?"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:137
 #, kde-format
@@ -1377,7 +1378,7 @@ msgstr[2] "Izgriezt %1 adrešu grāmatas mapju"
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:152
 #, kde-format
 msgid "Cut the selected address book folders from the address book."
-msgstr "No adrešu grāmata izgriezt atlasītās adrešu grāmatas mapes."
+msgstr "Izgriezt atlasītās adrešu grāmatas mapes no adrešu grāmatas."
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:155
 #, kde-format
@@ -1468,7 +1469,7 @@ msgstr "Izgriezt atlasītos kontaktus no adrešu grāmatas."
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:186
 #, kde-format
 msgid "Add &Address Book..."
-msgstr "Pievienot %adrešu grāmatu..."
+msgstr "Pievienot &adrešu grāmatu..."
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:188
 #, kde-format
@@ -1505,7 +1506,7 @@ msgid ""
 "</p>"
 msgstr ""
 "Dzēst atlasītās adrešu grāmatas<p>Šobrīd atlasītās adrešu grāmatas tiks "
-"izdzēstas kopā ar visiem kontaktiem un to saturošajām kontaktu grupām.</p>"
+"izdzēstas kopā ar visiem tajās esošajiem kontaktiem un kontaktu grupām.</p>"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:212
 #, kde-format
@@ -1545,7 +1546,7 @@ msgstr[2] "Atjaunināt %1 adrešu grāmatu"
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:229
 #, kde-format
 msgid "Updates the content of all folders of the selected address books."
-msgstr "Atjaunina atlasītu adrešu grāmatu mapju saturu."
+msgstr "Atjaunina visu atlasīto adrešu grāmatu mapju saturu."
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:233
 #, kde-format
