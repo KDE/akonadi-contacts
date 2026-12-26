@@ -63,7 +63,7 @@ PhoneTypeDialog::PhoneTypeDialog(KContacts::PhoneNumber::Type type, QWidget *par
 
 KContacts::PhoneNumber::Type PhoneTypeDialog::type() const
 {
-    KContacts::PhoneNumber::Type type = {};
+    KContacts::PhoneNumber::Type type;
 
     const auto buttons = mGroup->buttons();
     for (int i = 0; i < buttons.count(); ++i) {
