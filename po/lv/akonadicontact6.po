@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1389,7 +1389,8 @@ msgstr "Mapes īpašības..."
 #, kde-format
 msgid ""
 "Open a dialog to edit the properties of the selected address book folder."
-msgstr "Atvērt lodziņu, lai rediģētu atlasītās adrešu grāmatas mapes īpašības."
+msgstr ""
+"Atvērt dialoglodziņu, lai rediģētu atlasītās adrešu grāmatas mapes īpašības."
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:160
 #, kde-format
@@ -1533,7 +1534,7 @@ msgstr "Adrešu grāmatas īpašības..."
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:223
 #, kde-format
 msgid "Open a dialog to edit properties of the selected address book."
-msgstr "Atvērt lodziņu, lai rediģētu atlasītās adrešu grāmatas īpašības."
+msgstr "Atvērt dialoglodziņu, lai rediģētu atlasītās adrešu grāmatas īpašības."
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:226
 #, kde-format
@@ -1628,8 +1629,8 @@ msgid ""
 "Create a new contact<p>You will be presented with a dialog where you can add "
 "data about a person, including addresses and phone numbers.</p>"
 msgstr ""
-"Izveidot jaunu kontaktu<p>Atvērsies lodziņš, kurā varēsiet pievienot ziņas "
-"par personu, tostarp adreses un tālruņa numurus.</p>"
+"Izveidot jaunu kontaktu<p>Atvērsies dialoglodziņš, kurā varēsiet pievienot "
+"ziņas par personu, tostarp adreses un tālruņa numurus.</p>"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:544
 #, kde-format
@@ -1642,8 +1643,8 @@ msgid ""
 "Create a new group<p>You will be presented with a dialog where you can add a "
 "new group of contacts.</p>"
 msgstr ""
-"Izveidot jaunu grupu<p>Atvērsies lodziņš, kurā varēsiet pievienot jaunu "
-"kontaktu grupu.</p>"
+"Izveidot jaunu grupu<p>Atvērsies dialoglodziņš, kurā varēsiet pievienot "
+"jaunu kontaktu grupu.</p>"
 
 #: akonadi-contacts-widgets/standardcontactactionmanager.cpp:558
 #, kde-format
@@ -1652,7 +1653,7 @@ msgid ""
 "can edit the data stored about a person, including addresses and phone "
 "numbers.</p>"
 msgstr ""
-"Rediģēt atlasīto kontaktu<p>Atvērsies lodziņš, kurā varēsiet rediģēt "
+"Rediģēt atlasīto kontaktu<p>Atvērsies dialoglodziņš, kurā varēsiet rediģēt "
 "personas ziņas, tostarp adreses un tālruņa numurus.</p>"
 
 #: akonadi-contacts-widgets/textbrowser.cpp:58
@@ -1700,10 +1701,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Zvanīšanas komanda"
 
 #, fuzzy
-#~| msgid ""
-#~| "This command defines the application that shall be executed to dial a "
-#~| "contact's\n"
-#~| "                 phone number."
 #~ msgid ""
 #~ "This command defines the application that shall be executed to dial a "
 #~ "contact's phone number."
@@ -1712,11 +1709,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "                 telefona numuru."
 
 #, fuzzy
-#~| msgid ""
-#~| "The following placeholders can be used in the command:\n"
-#~| "   %N: The raw number as stored in the address book.\n"
-#~| "   %n: The normalized number with all non-digit characters removed.\n"
-#~| "      "
 #~ msgid ""
 #~ "The following placeholders can be used in the command:\n"
 #~ "   %N: The raw number as stored in the address book.\n"
@@ -1728,11 +1720,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "      "
 
 #, fuzzy
-#~| msgid ""
-#~| "Defines which application shall be used to dial the phone number of a "
-#~| "contact. If 'Skype' is selected the Skype application will be started "
-#~| "(if installed on the computer) and the number is dialed. If 'External "
-#~| "Application' is selected, a command with placeholders can be defined."
 #~ msgid ""
 #~ "Defines which application shall be used to send an SMS to the phone "
 #~ "number of a contact. If 'System Default' is selected the default handler "
@@ -1747,15 +1734,10 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "jānorāda komanda ar vietturiem."
 
 #, fuzzy
-#~| msgid "Phone Command"
 #~ msgid "SMS Command"
 #~ msgstr "Zvanīšanas komanda"
 
 #, fuzzy
-#~| msgid ""
-#~| "This command defines the application that shall be executed to dial a "
-#~| "contact's\n"
-#~| "                 phone number."
 #~ msgid ""
 #~ "This command defines the application that shall be executed to send an "
 #~ "SMS to a contact's phone number."
@@ -1764,11 +1746,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "                 telefona numuru."
 
 #, fuzzy
-#~| msgid ""
-#~| "The following placeholders can be used in the command:\n"
-#~| "   %N: The raw number as stored in the address book.\n"
-#~| "   %n: The normalized number with all non-digit characters removed.\n"
-#~| "      "
 #~ msgid ""
 #~ "The following placeholders can be used in the command:\n"
 #~ "   %N: The raw number as stored in the address book.\n"
@@ -1781,9 +1758,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "      "
 
 #, fuzzy
-#~| msgid ""
-#~| "There is no application set which could be executed. Please go to the "
-#~| "settings dialog and configure one."
 #~ msgid ""
 #~ "There is no application set which could be executed.\n"
 #~ "Please go to the settings dialog and configure one."
@@ -1792,9 +1766,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "norādiet to."
 
 #, fuzzy
-#~| msgid ""
-#~| "Unable to start skype process, check that skype executable is in your "
-#~| "PATH variable."
 #~ msgid ""
 #~ "Unable to start ekiga process, check that ekiga executable is in your "
 #~ "PATH variable."
@@ -1803,14 +1774,10 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "PATH mainīgajā."
 
 #, fuzzy
-#~| msgid "Skype Public API (DBus) seems to be disabled."
 #~ msgid "Ekiga Public API (D-Bus) seems to be disabled."
 #~ msgstr "Skype publiskais API (DBus), izskatās, ir atslēgts."
 
 #, fuzzy
-#~| msgid ""
-#~| "Unable to start skype process, check that skype executable is in your "
-#~| "PATH variable."
 #~ msgid ""
 #~ "Unable to start sflphone-client-kde process, check that sflphone-client-"
 #~ "kde executable is in your PATH variable."
@@ -1826,7 +1793,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "PATH mainīgajā."
 
 #, fuzzy
-#~| msgid "Skype Public API (DBus) seems to be disabled."
 #~ msgid "Skype Public API (D-Bus) seems to be disabled."
 #~ msgstr "Skype publiskais API (DBus), izskatās, ir atslēgts."
 
@@ -1837,7 +1803,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Protokolu nesaderība."
 
 #, fuzzy
-#~| msgid "Add Email"
 #~ msgid "Add a Country"
 #~ msgstr "Pievienot e-pastu"
 
@@ -1873,9 +1838,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "vietturiem."
 
 #, fuzzy
-#~| msgid ""
-#~| "This URL defines the website that shall be used to show a contact's\n"
-#~| "                 postal address."
 #~ msgid ""
 #~ "This URL defines the website that shall be used to show a contact's "
 #~ "postal address."
@@ -1902,10 +1864,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Adreses komanda"
 
 #, fuzzy
-#~| msgid ""
-#~| "This command defines the application that shall be executed to show a "
-#~| "contact's\n"
-#~| "                 postal address."
 #~ msgid ""
 #~ "This command defines the application that shall be executed to show a "
 #~ "contact's postal address."
@@ -1929,7 +1887,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "   %c: Valsts ISO kods"
 
 #, fuzzy
-#~| msgid "Show Contact Group"
 #~ msgctxt "@title:window"
 #~ msgid "Show Contact Group"
 #~ msgstr "Rādīt kontaktu grupu"
@@ -1938,7 +1895,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Izvēlēties adrešu grāmatu"
 
 #, fuzzy
-#~| msgid "Phone Command"
 #~ msgid "KdeConnect SMS Command"
 #~ msgstr "Zvanīšanas komanda"
 
@@ -1954,18 +1910,14 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ "jānorāda komanda ar vietturiem."
 
 #, fuzzy
-#~| msgid "Phone Command"
 #~ msgid "kdeconnect Command"
 #~ msgstr "Zvanīšanas komanda"
 
 #, fuzzy
-#~| msgid "Add to:"
 #~ msgid "Add IM"
 #~ msgstr "Pievienot:"
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Edit Address"
 #~ msgid "Edit Address"
 #~ msgstr "Rediģēt adresi"
 
@@ -1978,22 +1930,18 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "viesturs.zarins@mii.lu.lv"
 
 #, fuzzy
-#~| msgid "Addresses"
 #~ msgid "Show Address"
 #~ msgstr "Adreses"
 
 #, fuzzy
-#~| msgid "Phone Command"
 #~ msgid "Command:"
 #~ msgstr "Zvanīšanas komanda"
 
 #, fuzzy
-#~| msgid "Edit Phone Number"
 #~ msgid "Dial Phone Number"
 #~ msgstr "Rediģēt telefona numuru"
 
 #, fuzzy
-#~| msgid "Phones"
 #~ msgid "SflPhone"
 #~ msgstr "Telefoni"
 
@@ -2035,140 +1983,116 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgid "Name"
 #~ msgctxt "@title:group Name related properties of a contact"
 #~ msgid "Name"
 #~ msgstr "Vārds"
 
 #, fuzzy
-#~| msgid "Internet"
 #~ msgctxt "@title:group"
 #~ msgid "Internet"
 #~ msgstr "Internets"
 
 #, fuzzy
-#~| msgid "Phones"
 #~ msgctxt "@title:group"
 #~ msgid "Phones"
 #~ msgstr "Telefoni"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "@label The name of a contact"
 #~ msgid "Name:"
 #~ msgstr "Vārds:"
 
 #, fuzzy
-#~| msgid "Nickname:"
 #~ msgctxt "@label The nickname of a contact"
 #~ msgid "Nickname:"
 #~ msgstr "Iesauka:"
 
 #, fuzzy
-#~| msgid "Email:"
 #~ msgctxt "@label The email address of a contact"
 #~ msgid "Email:"
 #~ msgstr "E-pasts:"
 
 #, fuzzy
-#~| msgid "Homepage:"
 #~ msgctxt "@label The homepage URL of a contact"
 #~ msgid "Homepage:"
 #~ msgstr "Mājaslapa:"
 
 #, fuzzy
-#~| msgid "Blog:"
 #~ msgctxt "@label The blog URL of a contact"
 #~ msgid "Blog:"
 #~ msgstr "Emuārs:"
 
 #, fuzzy
-#~| msgid "Messaging:"
 #~ msgctxt "@label The instant messaging address of a contact"
 #~ msgid "Messaging:"
 #~ msgstr "Ziņapmaiņa:"
 
 #, fuzzy
-#~| msgid "Messaging:"
 #~ msgid "Messages"
 #~ msgstr "Ziņapmaiņa:"
 
 #, fuzzy
-#~| msgid "Edit Email Addresses"
 #~ msgctxt "@title:window"
 #~ msgid "Edit Instant Messaging Addresses"
 #~ msgstr "Rediģēt e-pasta adreses"
 
 #, fuzzy
-#~| msgid "Add..."
 #~ msgctxt "@action:button"
 #~ msgid "Add..."
 #~ msgstr "Pievienot..."
 
 #, fuzzy
-#~| msgid "Edit..."
 #~ msgctxt "@action:button"
 #~ msgid "Edit..."
 #~ msgstr "Rediģēt..."
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgctxt "@action:button"
 #~ msgid "Remove"
 #~ msgstr "Izņemt"
 
 #, fuzzy
-#~| msgid "Set Standard"
 #~ msgctxt "@action:button"
 #~ msgid "Set as Standard"
 #~ msgstr "Iesattīt par standarta"
 
 #, fuzzy
-#~| msgid "IM Address"
 #~ msgctxt "@title:window"
 #~ msgid "Add IM Address"
 #~ msgstr "Ziņapm. adrese"
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Edit Address"
 #~ msgctxt "@title:window"
 #~ msgid "Edit IM Address"
 #~ msgstr "Rediģēt adresi"
 
 #, fuzzy
-#~| msgid "Do you really want to delete this address?"
 #~ msgctxt "@info Instant messaging"
 #~ msgid ""
 #~ "Do you really want to delete the selected <resource>%1</resource> address?"
 #~ msgstr "Vai tiešām vēlaties dzēst šo adresi?"
 
 #, fuzzy
-#~| msgid "Confirm Remove"
 #~ msgctxt "@title:window"
 #~ msgid "Confirm Delete Resource"
 #~ msgstr "Apstiprināt izņemšanu"
 
 #, fuzzy
-#~| msgid "Protocol mismatch."
 #~ msgctxt "@label:listbox"
 #~ msgid "Protocol:"
 #~ msgstr "Protokolu nesaderība."
 
 #, fuzzy
-#~| msgid "Addresses"
 #~ msgctxt "@label:textbox IM address"
 #~ msgid "Address:"
 #~ msgstr "Adreses"
 
 #, fuzzy
-#~| msgid "Protocol mismatch."
 #~ msgctxt "instant messaging protocol"
 #~ msgid "Protocol"
 #~ msgstr "Protokolu nesaderība."
 
 #, fuzzy
-#~| msgid "Addresses"
 #~ msgctxt "instant messaging address"
 #~ msgid "Address"
 #~ msgstr "Adreses"
@@ -2177,13 +2101,11 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Pievienot"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgctxt "The title of a custom field"
 #~ msgid "Title"
 #~ msgstr "Amats:"
 
 #, fuzzy
-#~| msgid "Types"
 #~ msgctxt "The type of a custom field"
 #~ msgid "Type"
 #~ msgstr "Tipi"
@@ -2201,28 +2123,21 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Kontaktu resursa ID, kas satur noklusēto neseno kontaktu sarakstu."
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Address Types"
 #~ msgctxt "@label:listbox type of address"
 #~ msgid "Address type:"
 #~ msgstr "Adrešu tipi"
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "New..."
 #~ msgctxt "@action:button street/postal"
 #~ msgid "New..."
 #~ msgstr "Jauna..."
 
 #, fuzzy
-#~| msgid "Edit..."
 #~ msgctxt "@action:button street/postal"
 #~ msgid "Edit..."
 #~ msgstr "Rediģēt..."
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Delete"
 #~ msgctxt "@action:button street/postal"
 #~ msgid "Delete"
 #~ msgstr "Dzēst"
@@ -2259,49 +2174,41 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Rediģēt etiķeti..."
 
 #, fuzzy
-#~| msgid "Pronunciation:"
 #~ msgctxt "@label The pronunciation of a contact's name"
 #~ msgid "Pronunciation:"
 #~ msgstr "Izruna:"
 
 #, fuzzy
-#~| msgid "Addresses"
 #~ msgctxt "@title:group"
 #~ msgid "Addresses"
 #~ msgstr "Adreses"
 
 #, fuzzy
-#~| msgid "Coordinates"
 #~ msgctxt "@title:group"
 #~ msgid "Coordinates"
 #~ msgstr "Koordinātas"
 
 #, fuzzy
-#~| msgid "Latitude:"
 #~ msgctxt "@label"
 #~ msgid "Latitude:"
 #~ msgstr "Platums:"
 
 #, fuzzy
-#~| msgid "Longitude:"
 #~ msgctxt "@label"
 #~ msgid "Longitude:"
 #~ msgstr "Garums:"
 
 #, fuzzy
-#~| msgid "Change..."
 #~ msgctxt "@label Change the coordinates"
 #~ msgid "Change..."
 #~ msgstr "Mainīt..."
 
 #, fuzzy
-#~| msgid "n/a"
 #~ msgctxt "@label Coordinates are not available"
 #~ msgid "n/a"
 #~ msgstr "n/p"
 
 #, fuzzy
-#~| msgid "%1 %2"
 #~ msgctxt "@label The formatted coordinates"
 #~ msgid "%1 %2"
 #~ msgstr "%1 %2"
@@ -2311,8 +2218,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Koorfinātu izvēle"
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Decimal"
 #~ msgctxt "@title:group Decimal representation of coordinates"
 #~ msgid "Decimal"
 #~ msgstr "Decimāli"
@@ -2368,51 +2273,40 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Saglabāt..."
 
 #, fuzzy
-#~| msgid "General"
 #~ msgctxt "@title:group General properties of a contact"
 #~ msgid "General"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Groupware"
 #~ msgctxt "@title:group"
 #~ msgid "Groupware"
 #~ msgstr "Grupdarbs"
 
 #, fuzzy
-#~| msgid "Dates"
 #~ msgctxt "@title:group Date related properties of a contact"
 #~ msgid "Dates"
 #~ msgstr "Datumi"
 
 #, fuzzy
-#~| msgid "Family"
 #~ msgctxt "@title:group Family related properties of a contact"
 #~ msgid "Family"
 #~ msgstr "Ģimene"
 
 #, fuzzy
-#~| msgid "Change..."
 #~ msgid "Change url..."
 #~ msgstr "Mainīt..."
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Delete"
 #~ msgctxt "@info"
 #~ msgid "Delete tag"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Delete"
 #~ msgctxt "@title"
 #~ msgid "Delete tag"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgctxt "street/postal"
-#~| msgid "Delete"
 #~ msgctxt "@action:button"
 #~ msgid "Delete"
 #~ msgstr "Dzēst"
@@ -2425,7 +2319,6 @@ msgstr "Atlasiet adrešu grāmatu, kurā saglabāt kontaktu:"
 #~ msgstr "Iesattīt par standarta"
 
 #, fuzzy
-#~| msgid "Notes"
 #~ msgctxt "@title:group"
 #~ msgid "Notes"
 #~ msgstr "Piezīmes"
