@@ -28,6 +28,7 @@
 
 #include <QMessageBox>
 #include <QPointer>
+#include <QPushButton>
 #include <QTimer>
 
 using namespace Akonadi;
@@ -135,10 +136,14 @@ void ContactGroupEditorPrivate::itemChanged(const Item &item, const QSet<QByteAr
     QPointer<QMessageBox> dlg = new QMessageBox(mParent); // krazy:exclude=qclasses
 
     dlg->setInformativeText(i18n("The contact group has been changed by someone else.\nWhat should be done?"));
-    dlg->addButton(i18nc("@action:button", "Take over changes"), QMessageBox::AcceptRole);
+    auto takeOverChangeButton = dlg->addButton(i18nc("@action:button", "Take over changes"), QMessageBox::AcceptRole);
     dlg->addButton(i18nc("@action:button", "Ignore and Overwrite changes"), QMessageBox::RejectRole);
 
-    if (dlg->exec() == QMessageBox::AcceptRole) {
+    dlg->exec();
+    if (!dlg) {
+        return;
+    }
+    if (dlg->clickedButton() == takeOverChangeButton) {
         auto job = new ItemFetchJob(mItem);
         job->fetchScope().fetchFullPayload();
         job->fetchScope().setAncestorRetrieval(Akonadi::ItemFetchScope::Parent);

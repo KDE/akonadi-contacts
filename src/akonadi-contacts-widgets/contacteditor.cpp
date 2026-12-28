@@ -26,6 +26,7 @@
 
 #include <QMessageBox>
 #include <QPointer>
+#include <QPushButton>
 #include <QVBoxLayout>
 
 using namespace Akonadi;
@@ -163,10 +164,14 @@ void Akonadi::AkonadiContactEditorPrivate::itemChanged(const Akonadi::Item &item
     QPointer<QMessageBox> dlg = new QMessageBox(mParent); // krazy:exclude=qclasses
 
     dlg->setInformativeText(i18n("The contact has been changed by someone else.\nWhat should be done?"));
-    dlg->addButton(i18nc("@action:button", "Take over changes"), QMessageBox::AcceptRole);
+    auto takeOverButton = dlg->addButton(i18nc("@action:button", "Take over changes"), QMessageBox::AcceptRole);
     dlg->addButton(i18nc("@action:button", "Ignore and Overwrite changes"), QMessageBox::RejectRole);
 
-    if (dlg->exec() == QMessageBox::AcceptRole) {
+    dlg->exec();
+    if (!dlg) {
+        return;
+    }
+    if (dlg->clickedButton() == takeOverButton) {
         auto job = new Akonadi::ItemFetchJob(mItem);
         job->fetchScope().fetchFullPayload();
         job->fetchScope().fetchAttribute<Akonadi::ContactMetaDataAttribute>();
