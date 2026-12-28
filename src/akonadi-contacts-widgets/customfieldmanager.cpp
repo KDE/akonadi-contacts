@@ -42,7 +42,7 @@ CustomField::List CustomFieldManager::globalCustomFieldDescriptions()
         const QString value = group.readEntry(key, QString());
         const int pos = value.indexOf(u':');
         if (pos != -1) {
-            field.setType(CustomField::stringToType(value.left(pos - 1)));
+            field.setType(CustomField::stringToType(value.left(pos)));
             field.setTitle(value.mid(pos + 1));
         }
 
