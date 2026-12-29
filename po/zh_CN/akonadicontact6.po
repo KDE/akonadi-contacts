@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -211,7 +211,7 @@ msgstr "部门"
 msgid "IM Address"
 msgstr "IM 地址"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:165
+#: akonadi-contacts-widgets/contacteditor.cpp:166
 #, kde-format
 msgid ""
 "The contact has been changed by someone else.\n"
@@ -220,29 +220,29 @@ msgstr ""
 "联系人已被其他人更改。\n"
 "需要做什么吗？"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:166
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:138
+#: akonadi-contacts-widgets/contacteditor.cpp:167
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:139
 #, kde-format
 msgctxt "@action:button"
 msgid "Take over changes"
 msgstr "应用更改"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:167
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:139
+#: akonadi-contacts-widgets/contacteditor.cpp:168
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore and Overwrite changes"
 msgstr "忽略并覆盖更改"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:281
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:293
+#: akonadi-contacts-widgets/contacteditor.cpp:286
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:298
 #: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
 msgstr "选择地址簿"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:282
+#: akonadi-contacts-widgets/contacteditor.cpp:287
 #, kde-format
 msgid "Select the address book the new contact shall be saved in:"
 msgstr "选择要存放新联系人的地址簿："
@@ -313,7 +313,7 @@ msgctxt "@action:button"
 msgid "Do Not Cancel"
 msgstr "不要取消"
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:137
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:138
 #, kde-format
 msgid ""
 "The contact group has been changed by someone else.\n"
@@ -322,12 +322,12 @@ msgstr ""
 "联系人组已被其他人更改。\n"
 "需要做什么吗？"
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:178
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:183
 #, kde-format
 msgid "The name of the contact group must not be empty."
 msgstr "联系人组的名称不能为空。"
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:294
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:299
 #, kde-format
 msgid "Select the address book the new contact group shall be saved in:"
 msgstr "选择要存放新联系人组的地址簿："

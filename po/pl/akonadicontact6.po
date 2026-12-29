@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2026-11-11 18:50+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -214,7 +214,7 @@ msgstr "Dział"
 msgid "IM Address"
 msgstr "Adres komunikatora internetowego"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:165
+#: akonadi-contacts-widgets/contacteditor.cpp:166
 #, kde-format
 msgid ""
 "The contact has been changed by someone else.\n"
@@ -223,29 +223,29 @@ msgstr ""
 "Kontakt został zmieniony przez inną osobę.\n"
 "Co zrobić?"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:166
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:138
+#: akonadi-contacts-widgets/contacteditor.cpp:167
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:139
 #, kde-format
 msgctxt "@action:button"
 msgid "Take over changes"
 msgstr "Przejmij zmiany"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:167
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:139
+#: akonadi-contacts-widgets/contacteditor.cpp:168
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore and Overwrite changes"
 msgstr "Pomiń i zastąp zmiany"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:281
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:293
+#: akonadi-contacts-widgets/contacteditor.cpp:286
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:298
 #: akonadi-contacts-widgets/widgets/selectaddressbookdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
 msgstr "Wybierz książkę adresową"
 
-#: akonadi-contacts-widgets/contacteditor.cpp:282
+#: akonadi-contacts-widgets/contacteditor.cpp:287
 #, kde-format
 msgid "Select the address book the new contact shall be saved in:"
 msgstr "Wybierz książkę adresową, w której zostanie zapisany nowy kontakt:"
@@ -316,7 +316,7 @@ msgctxt "@action:button"
 msgid "Do Not Cancel"
 msgstr "Nie anuluj"
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:137
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:138
 #, kde-format
 msgid ""
 "The contact group has been changed by someone else.\n"
@@ -325,12 +325,12 @@ msgstr ""
 "Grupa kontaktów została zmieniona prze inną osobę.\n"
 "Co powinno zostać zrobione?"
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:178
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:183
 #, kde-format
 msgid "The name of the contact group must not be empty."
 msgstr "Nazwa grupy kontaktów nie może pozostać pusta."
 
-#: akonadi-contacts-widgets/contactgroupeditor.cpp:294
+#: akonadi-contacts-widgets/contactgroupeditor.cpp:299
 #, kde-format
 msgid "Select the address book the new contact group shall be saved in:"
 msgstr ""
