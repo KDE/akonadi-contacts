@@ -20,14 +20,14 @@ static QString createToolTip(const KContacts::ContactGroup &group)
 {
     QString txt = QStringLiteral("<qt>");
 
-    txt += QStringLiteral("<b>%1</b>").arg(i18n("Distribution List %1", group.name()));
+    txt += QStringLiteral("<b>%1</b>").arg(i18n("Distribution List %1", group.name().toHtmlEscaped()));
     txt += QLatin1StringView("<ul>");
     const uint groupDataCount(group.dataCount());
     for (uint i = 0; i < groupDataCount; ++i) {
         txt += QLatin1StringView("<li>");
-        txt += group.data(i).name() + u' ';
+        txt += group.data(i).name().toHtmlEscaped() + u' ';
         txt += QLatin1StringView("<em>");
-        txt += group.data(i).email();
+        txt += group.data(i).email().toHtmlEscaped();
         txt += QLatin1StringView("</em></li>");
     }
     txt += QLatin1StringView("</ul>");
@@ -38,7 +38,7 @@ static QString createToolTip(const KContacts::ContactGroup &group)
 
 static QString createToolTip(const QString &name, const QString &email)
 {
-    return QStringLiteral("<qt>%1<b>%2</b></qt>").arg(name.isEmpty() ? QString() : name + QLatin1StringView("<br/>"), email);
+    return QStringLiteral("<qt>%1<b>%2</b></qt>").arg(name.isEmpty() ? QString() : name.toHtmlEscaped() + QLatin1StringView("<br/>"), email.toHtmlEscaped());
 }
 
 EmailAddressSelectionProxyModel::EmailAddressSelectionProxyModel(QObject *parent)
