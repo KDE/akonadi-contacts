@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 00:59+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -794,7 +794,7 @@ msgstr "Noņemt e-pastu"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow remote content in received HTML messages"
-msgstr "Atļaut attālināto saturu saņemtajos HTML ziņojumos"
+msgstr "Atļaut attālo saturu saņemtajos HTML ziņojumos"
 
 #: akonadi-contacts-widgets/editor/generalinfoeditor/messageformattingwidget.cpp:27
 #, kde-format
